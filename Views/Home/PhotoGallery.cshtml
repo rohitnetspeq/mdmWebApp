@@ -1,0 +1,92 @@
+﻿@{
+    ViewData["Title"] = "Home Page 2";
+    Layout = "_Layout2";
+}
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@@fancyapps/ui@@5.0/dist/fancybox/fancybox.css" />
+
+@* <div class="campus-life-area ptb-100">
+    <div class="container">
+        <div class="section-title">
+            <h2>Photo Gallery</h2>
+        </div>
+        <div class="campus-grid">
+            <a href="@Url.Content("~/img/images2/images/sist/song.jpg")" data-fancybox="campus-gallery" data-caption="Art & Culture">
+                <img src="@Url.Content("~/img/images2/images/sist/song.jpg")" alt="Art & Culture">
+            </a>
+            <a href="@Url.Content("~/img/images2/images/sist/yoga1.jpg")" data-fancybox="campus-gallery" data-caption="Yoga & Fitness">
+                <img src="@Url.Content("~/img/images2/images/sist/yoga1.jpg")" alt="Yoga & Fitness">
+            </a>
+            <a href="@Url.Content("~/img/images2/images/sist/student.jpg")" data-fancybox="campus-gallery" data-caption="Student Life">
+                <img src="@Url.Content("~/img/images2/images/sist/student.jpg")" alt="Student Life">
+            </a>
+            <a href="@Url.Content("~/img/images2/images/sist/marathon5.png")" data-fancybox="campus-gallery" data-caption="Athletics & Fitness">
+                <img src="@Url.Content("~/img/images2/images/sist/marathon5.png")" alt="Athletics & Fitness">
+            </a>
+        </div>
+    </div>
+</div>
+ *@
+
+
+<div class="campus-life-area ptb-100">
+    <div class="container">
+        <div class="section-title text-center mb-4">
+            <h2>Photo Gallery</h2>
+        </div>
+
+        <div class="campus-grid" style="text-align: center;">
+            <!-- Image 1 -->
+            <div style="display: inline-block; margin: 15px;">
+                <a href="@Url.Content("~/img/images2/images/sist/song.jpg")" data-fancybox="campus-gallery" data-caption="Art & Culture">
+                    <img src="@Url.Content("~/img/images2/images/sist/song.jpg")" width="300" alt="Art & Culture">
+                </a>
+                <div>Art & Culture</div>
+            </div>
+
+            <!-- Image 2 -->
+            <div style="display: inline-block; margin: 15px;">
+                <a href="@Url.Content("~/img/images2/images/sist/yoga1.jpg")" data-fancybox="campus-gallery" data-caption="Yoga & Fitness">
+                    <img src="@Url.Content("~/img/images2/images/sist/yoga1.jpg")" width="300" alt="Yoga & Fitness">
+                </a>
+                <div>Yoga & Fitness</div>
+            </div>
+
+            <!-- Image 3 -->
+            <div style="display: inline-block; margin: 15px;">
+                <a href="@Url.Content("~/img/images2/images/sist/student.jpg")" data-fancybox="campus-gallery" data-caption="Student Life">
+                    <img src="@Url.Content("~/img/images2/images/sist/student.jpg")" width="300" alt="Student Life">
+                </a>
+                <div>Student Life</div>
+            </div>
+
+            <!-- Image 4 -->
+            <div style="display: inline-block; margin: 15px;">
+                <a href="@Url.Content("~/img/images2/images/sist/marathon5.png")" data-fancybox="campus-gallery" data-caption="Athletics & Fitness">
+                    <img src="@Url.Content("~/img/images2/images/sist/marathon5.png")" width="300" alt="Athletics & Fitness">
+                </a>
+                <div>Athletics & Fitness</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@@fancyapps/ui@@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script>
+
+    Fancybox.bind("[data-fancybox]", {
+        Toolbar: {
+            display: {
+                left: ["infobar"],
+                middle: [],
+                right: ["slideshow", "thumbs", "close"]
+            }
+        }
+    });
+</script>

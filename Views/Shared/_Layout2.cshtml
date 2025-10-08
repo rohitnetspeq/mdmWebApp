@@ -1,0 +1,417 @@
+﻿
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link href="~/css/css2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/css2/css/meanmenu.css" rel="stylesheet" />
+    <link href="~/css/css2/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="~/css/css2/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="~/css/css2/css/magnific-popup.min.css" rel="stylesheet" />
+    <link href="~/css/css2/css/flaticon.css" rel="stylesheet" />
+    <link href="~/css/css2/css/remixicon.css" rel="stylesheet" />
+    <link href="~/css/css2/css/odometer.min.css" rel="stylesheet" />
+    <link href="~/css/css2/css/aos.css" rel="stylesheet" />
+    <link href="~/css/css2/css/style.css" rel="stylesheet" />
+    <link href="~/css/css2/css/dark.css" rel="stylesheet" />
+    <link href="~/css/css2/css/responsive.css" rel="stylesheet" />
+    <link href="~/css/css2/css/fontsizestyle.css" rel="stylesheet" />
+
+    <link href="~/lib/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+
+        .icon-float {
+            position: absolute; /* Fixed position to keep it in place while scrolling */
+            top: 35%; /* Center it vertically */
+            left: 30px; /* Adjust distance from the left */
+            transform: translateY(-50%); /* Adjust for vertical centering */
+            z-index: 1000; /* Make sure it's above other content but below the navbar */
+        }
+
+            .icon-float ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+                .icon-float ul li {
+                    margin-bottom: 10px;
+                }
+
+                    .icon-float ul li a {
+                        display: block;
+                        width: 180px;
+                        height: auto;
+                        background-color: #007bff;
+                        color: white;
+                        text-align: center;
+                        line-height: 1.5;
+                        padding: 10px 0;
+                        font-size: 16px;
+                        font-weight: bold;
+                        border-radius: 8px;
+                        transition: background-color 0.3s;
+                        text-decoration: none;
+                    }
+
+                        .icon-float ul li a:hover {
+                            background-color: #0056b3;
+                        }
+    </style>
+    <title>SIST - Sikkim Istitute of science and technology</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+
+
+    <div class="top-header-area">
+        <div class="container-fluid">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-lg-9 col-md-9">
+                    <div class="header-left-content">
+                        <p>Email ID: mdmsikkim@gmail.com</p>
+                    </div>
+                </div>
+                
+              
+                <div class="col-lg-3 col-md-3">
+                    <div class="header-right-content">
+                        <div class="list">
+                            <ul>
+                                  <li class="font-size-controls">
+                                    <button id="decreaseFont" class="font-btn" title="Decrease Font Size">-A</button>
+                                    <button id="normalFont" class="font-btn" title="Normal Font Size">A</button>
+                                    <button id="increaseFont" class="font-btn" title="Increase Font Size">A+</button>
+                                  </li>
+
+                                  <li>
+                                    <label class="theme-switch">
+                                      <input type="checkbox" id="themeToggle">
+                                      <span class="slider round"></span>
+                                    </label>
+                                  </li>
+
+                                  <li><a href="#"><i class="flaticon-user"></i> Login</a></li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="navbar-area nav-bg-2">
+        <div class="mobile-responsive-nav">
+            <div class="container">
+                <div class="mobile-responsive-menu">
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="~/css/css2/img/mainlogo-dark1.png" class="main-logo" lt="logo">
+                            <img src="~/css/css2/img/mainlogo-light1.png" class="white-logo" alt="logo" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="desktop-nav">
+            <div class="container-fluid">
+                <nav class="navbar navbar-expand-md navbar-light">
+                    <a class="navbar-brand" href="#">
+                        @* <img src="~/img/images2/images/sist/logo-dark.png" alt="logo"> *@
+                        <img src="~/css/css2/img/mainlogo-dark1.png" class="main-logo" lt="logo">
+                        <img src="~/css/css2/img/mainlogo-light1.png" class="white-logo" alt="logo" />
+                    </a>
+                    <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a href="/" class="nav-link">
+                                    Home
+                                </a>
+                               
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    About Us
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    Notice
+                                </a>
+                                
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link dropdown-toggle">
+                                    Gallery
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li class="nav-item">
+                                        <a href="#" class="nav-link">Photo</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#" class="nav-link">
+                                            Video
+                                        </a>
+                                       @*  <ul class="dropdown-menu">
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link">Civil Dept</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a href="#" class="nav-link">Cumputer Dept</a>
+                                            </li>
+                                        </ul> *@
+                                    </li>
+                                </ul>
+                            </li>
+                            
+                            <li class="nav-item">
+                                <a href="contact-us.html" class="nav-link">Contact Us</a>
+                            </li>
+                        </ul>
+                       @*  <div class="others-options">
+                            <div class="icon">
+                                <i class="ri-menu-3-fill" data-bs-toggle="modal" data-bs-target="#sidebarModal"></i>
+                            </div>
+                        </div> *@
+                    </div>
+                </nav>
+            </div>
+        </div>
+        @* <div class="others-option-for-responsive">
+            <div class="container">
+                <div class="dot-menu">
+                    <div class="inner">
+                        <div class="icon">
+                            <i class="ri-menu-3-fill" data-bs-toggle="modal" data-bs-target="#sidebarModal"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> *@
+    </div>
+
+
+     @* <div class="sidebarModal modal right fade" id="sidebarModal" tabindex="-1" role="dialog">
+         <div class="modal-dialog" role="document">
+             <div class="modal-content">
+                 <button type="button" class="close" data-bs-dismiss="modal"><i class="ri-close-line"></i></button>
+                 <div class="modal-body">
+                     <a href="index.html">
+                         <img src="~/css/css6/img/sist/mainlogo-dark1.png" class="main-logo" alt="logo">
+                         <img src="~/css/css6/img/sist/mainlogo-light1.png" class="white-logo" alt="logo" />
+                     </a>
+                     <div class="sidebar-content">
+                         <h3>About Us</h3>
+                         <p>Sikkim Institute of Science & Technology is the only Government Engineering Degree College of Sikkim located at Chisopani, South Sikkim.</p>
+                         <div class="sidebar-btn">
+                             <a href="contact.html" class="default-btn">Let’s Talk</a>
+                         </div>
+                     </div>
+                     <div class="sidebar-contact-info">
+                         <h3>Contact Information</h3>
+                         <ul class="info-list">
+                             <li><i class="ri-phone-fill"></i> <a href="tel:6294787509">+91 629-478-7509</a></li>
+                             <li><i class="ri-mail-line"></i><a href="#"><span class="__cf_email__" data-cfemail="630b060f0f0c2310020d164d000c0e">[email&#160;protected]</span></a></li>
+                             <li><i class="ri-map-pin-line"></i> Chisopani, Jorethang, Sikkim 737121</li>
+                         </ul>
+                     </div>
+                     <ul class="sidebar-social-list">
+                         <li>
+                             <a href="#" target="_blank"><i class="flaticon-facebook"></i></a>
+                         </li>
+                         <li>
+                             <a href="#" target="_blank"><i class="flaticon-twitter"></i></a>
+                         </li>
+                         <li>
+                             <a href="#" target="_blank"><i class="flaticon-youtube"></i></a>
+                         </li>
+                         <li>
+                             <a href="#" target="_blank"><i class="flaticon-instagram"></i></a>
+                         </li>
+                     </ul>
+                     <div class="contact-form">
+                         <h3>Ready to Get Started?</h3>
+                         <form id="contactForm">
+                             <div class="row">
+                                 <div class="col-lg-12 col-md-6">
+                                     <div class="form-group">
+                                         <input type="text" name="name" class="form-control" required data-error="Please enter your name" placeholder="Your name">
+                                         <div class="help-block with-errors"></div>
+                                     </div>
+                                 </div>
+                                 <div class="col-lg-12 col-md-6">
+                                     <div class="form-group">
+                                         <input type="email" name="email" class="form-control" required data-error="Please enter your email" placeholder="Your email address">
+                                         <div class="help-block with-errors"></div>
+                                     </div>
+                                 </div>
+                                 <div class="col-lg-12 col-md-12">
+                                     <div class="form-group">
+                                         <input type="text" name="phone_number" class="form-control" required data-error="Please enter your phone number" placeholder="Your phone number">
+                                         <div class="help-block with-errors"></div>
+                                     </div>
+                                 </div>
+                                 <div class="col-lg-12 col-md-12">
+                                     <div class="form-group">
+ <textarea name="message" class="form-control" cols="30" rows="6" required data-error="Please enter your message" placeholder="Write your message..."></textarea>
+                                         <div class="help-block with-errors"></div>
+                                     </div>
+                                 </div>
+                                 <div class="col-lg-12 col-md-12">
+                                     <button type="submit" class="default-btn">Send Message<span></span></button>
+                                     <div id="msgSubmit" class="h3 text-center hidden"></div>
+                                     <div class="clearfix"></div>
+                                 </div>
+                             </div>
+                         </form>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div> *@
+    <div>
+
+        @RenderBody()
+
+    </div>
+    <div class="footer-area pt-100 pb-70">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-sm-6">
+                    <div class="footer-logo-area">
+                        <a href="index.html"><img src="~/css/css2/img/mainlogo-dark1.png" alt="Image"></a>
+                        <p>
+                            The Mid Day Meal Scheme is a school meal programme of the Government of India designed to improve the nutritional status of school-age children nationwide.
+                        </p>
+                        <div class="contact-list">
+                            <ul>
+                                <li>
+                                    <a href="tel:+91 629 478 7509">
+                                        +91 629 478 7509
+                                    </a>
+                                </li>
+                                <li><a href="#"><span  >mdmsikkim@gmail.com</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="footer-widjet">
+                        <h3>Quick Links</h3>
+                        <div class="list">
+                            <ul>
+                                <li><a href="campus-life.html">Notification & Circular</a></li>
+                                <li><a href="campus-life.html">News & Announcement</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="footer-widjet">
+                        <h3>Other Links</h3>
+                        <div class="list">
+                            <ul>
+                                <li>
+                                    <a href="campus-life.html">
+                                        Photo Gallery
+                                    </a>
+                                </li>
+                                <li><a href="#">Video Gallery</a></li>
+                                <li><a href="campus-life.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-6">
+                    <div class="footer-widjet">
+                        <h3>Legal</h3>
+                        <div class="list">
+                            <ul>
+                                <li><a href="#">Terms of Use    </a></li>
+                                <li><a href="#">Accessibility Statement</a></li>
+                                <li><a href="#">Copyright</a></li>
+                                <li><a href="#">Disclaimer</a></li>
+                                <li><a href="#">Link To Us</a></li>
+                                <li><a href="#">RTI</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="shape">
+                <img src="~/img/images2/images/shape-1.png" alt="Image">
+            </div>
+        </div>
+    </div>
+
+
+    <div class="copyright-area">
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-lg-4 col-md-4">
+                        <div class="social-content">
+                            <ul>
+                                <li><span>Follow Us On</span></li>
+                                <li>
+                                    <a href="#" target="_blank"><i class="ri-facebook-fill"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><i class="ri-twitter-fill"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><i class="ri-instagram-line"></i></a>
+                                </li>
+                                <li>
+                                    <a href="#" target="_blank"><i class="ri-linkedin-fill"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-8 col-md-8">
+                        <div class="copy">
+                            
+                            <p> Copyright © 2025 Human Resource Development Department, Government of Sikkim</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="go-top">
+        <i class="ri-arrow-up-s-line"></i>
+        <i class="ri-arrow-up-s-line"></i>
+    </div>
+
+
+    <script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="~/js/js2/js/jquery.min.js"></script>
+    <script src="~/js/js2/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/js2/js/jquery.meanmenu.js"></script>
+    <script src="~/js/js2/js/owl.carousel.min.js"></script>
+    <script src="~/js/js2/js/carousel-thumbs.min.js"></script>
+    <script src="~/js/js2/js/jquery.magnific-popup.min.js"></script>
+    <script src="~/js/js2/js/aos.js"></script>
+    <script src="~/js/js2/js/odometer.min.js"></script>
+    <script src="~/js/js2/js/appear.min.js"></script>
+    <script src="~/js/js2/js/form-validator.min.js"></script>
+
+    <script src="~/js/js2/js/contact-form-script.js"></script>
+    <script src="~/js/js2/js/ajaxchimp.min.js"></script>
+
+    <script src="~/js/js2/js/custom.js"></script>
+    <script src="~/js/js2/js/font-size.js"></script>
+    
+
+</body>
+
+<!-- Mirrored from templates.hibootstrap.com/sanu/default/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 31 Aug 2024 10:12:14 GMT -->
+</html>
