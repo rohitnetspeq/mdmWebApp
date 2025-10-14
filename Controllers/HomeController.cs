@@ -17,6 +17,11 @@ namespace SIST.Web.Controllers
         {
             return View();
         }
+
+        public IActionResult Login()
+        {
+            return View();
+        }
         public IActionResult Index2()
         {
             return View();

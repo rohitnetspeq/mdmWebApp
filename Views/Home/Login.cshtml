@@ -1,0 +1,111 @@
+﻿@{
+    ViewData["Title"] = "Home Page 2";
+    Layout = "_LayoutLogin";
+}
+
+<style>
+    .login-btn {
+        
+        background-color: #111d5e;
+        color: #fff;
+        border-radius: 30px;
+      
+    }
+
+
+        .login-btn:hover {
+            background-color: #111d5e;
+            color: #fff;
+            transform: scaleX(1);
+        }
+
+         
+
+  .login-txt-size {
+      font-size: 14px !important;
+  }
+
+    input::placeholder {
+        font-size: 14px; 
+        color: gray; 
+    }
+
+    .forgot-password-txt {
+        color: #111d5e;
+    }
+
+
+
+</style>
+
+
+<div class="container" style="min-height:90.9vh; display:flex; justify-content:center; align-items:center;">
+    <div class="card shadow-lg p-4" style="width:100%; max-width:400px; border: none; border-radius:10px;">
+        <div class="text-center mb-4">
+            <h2>Login</h2>
+            <p class="text-muted login-txt-size">Please enter your credentials</p>
+        </div>
+
+        <form action="/Account/Login" method="post" class="needs-validation" novalidate>
+            <div class="form-group mb-3">
+                <label for="Username" class="control-label login-txt-size">Username</label>
+                <input type="text" id="Username" name="Username" class="form-control" placeholder="Enter your username" required />
+            </div>
+
+            <div class="form-group mb-3">
+                <label for="Password" class="control-label login-txt-size">Password</label>
+                <input type="password" id="Password" name="Password" class="form-control" placeholder="Enter your password" required />
+            </div>
+
+             @* <div class="form-group mb-3">
+                 <button type="submit" class="btn btn-primary btn-block w-100">Login</button>
+             </div> *@
+            <div class="form-group text-center mt-4">
+                <a href="./home/PhotoAlbum" class="login-btn btn btn-block w-100">Login</i></a>
+
+            </div>
+
+            <div class="text-center mt-4">
+                <small>
+                    <a href="#" class="text-decoration-none forgot-password-txt">Forgot Password?</a>
+                </small>
+            </div>
+        </form>
+    </div>
+</div>
+
+ @* <div class="container" style="min-height:100vh; display:flex; justify-content:center; align-items:center;">
+     <div class="card shadow-lg p-4" style="width:100%; max-width:400px; border-radius:15px;">
+         <div class="text-center mb-4">
+             <h3 class="font-weight-bold">Login</h3>
+             <p class="text-muted">Please enter your credentials</p>
+         </div>
+
+         @using (Html.BeginForm("Login", "Account", FormMethod.Post, new { @class = "needs-validation", novalidate = "novalidate" }))
+         {
+             @Html.AntiForgeryToken()
+
+             <div class="form-group mb-3">
+                 <label for="Username" class="control-label">Username</label>
+                 @Html.TextBoxFor(m => m.Username, new { @class = "form-control", placeholder = "Enter your username", required = "required" })
+                 @Html.ValidationMessageFor(m => m.Username, "", new { @class = "text-danger" })
+             </div>
+
+             <div class="form-group mb-3">
+                 <label for="Password" class="control-label">Password</label>
+                 @Html.PasswordFor(m => m.Password, new { @class = "form-control", placeholder = "Enter your password", required = "required" })
+                 @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+             </div>
+
+             <div class="form-group mb-3">
+                 <button type="submit" class="btn btn-primary btn-block">Login</button>
+             </div>
+
+             <div class="text-center">
+                 <small>
+                     <a href="@Url.Action("ForgotPassword", "Account")" class="text-decoration-none">Forgot Password?</a>
+                 </small>
+             </div>
+         }
+     </div>
+ </div> *@

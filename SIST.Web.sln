@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35222.181
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIST.Web", "SIST.Web.csproj", "{CF8F4572-FB25-4D8E-A398-93FC1386B9FA}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SIST.Web", "SIST.Web.csproj", "{CF8F4572-FB25-4D8E-A398-93FC1386B9FA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

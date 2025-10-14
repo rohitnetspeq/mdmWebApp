@@ -3,6 +3,110 @@
     Layout = "_Layout2";
 }
 
+<style>
+
+    .pagination-container ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .page {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 3rem;
+        margin: 1rem 0;
+        border-radius: 0.4rem;
+        background: #fff;
+        flex-wrap: wrap;
+    }
+
+    .page__numbers,
+    .page__btn,
+    .page__dots {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0.4rem;
+        font-size: 1rem;
+        cursor: pointer;
+    }
+
+    .page__dots {
+        width: 1.6rem;
+        height: 1.6rem;
+        color: rgba(35,173,173,0.88);
+        cursor: default;
+    }
+
+    .page__numbers {
+        width: 1.6rem;
+        height: 1.6rem;
+        border-radius: 0.3rem;
+        color: #6E8CFB;
+    }
+
+        .page__numbers:hover {
+            color: #6E8CFB;
+        }
+
+        .page__numbers.active {
+            color: #fff;
+            background: #6E8CFB;
+            font-weight: 600;
+            border: 1px solid #6E8CFB;
+            padding: 1em;
+        }
+
+    .page__btn {
+        color: #6E8CFB;
+        font-size: 1.2em;
+        font-weight: 600;
+    }
+
+        .page__btn.disabled a {
+            pointer-events: none;
+            color: gray;
+        }
+
+        .page__btn a:hover {
+            color: #6E8CFB;
+        }
+
+        .page__btn.active:hover {
+            color: #6E8CFB;
+        }
+
+    .pagination-container ul li a {
+        color: #6E8CFB;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+    .page__numbers.active a {
+        color: #fff;
+        background: #6E8CFB;
+        font-weight: 600;
+        border: 1px solid #6E8CFB;
+        border-radius: 0.3rem;
+    }
+
+    .page__numbers:not(.active) a:hover {
+        color: #6E8CFB;
+    }
+
+    .btn-small-font {
+        font-size: 0.75rem;
+        padding: 0.25rem 0.5rem;
+    }
+
+</style>
+
 <div class="banner-area">
     @*   <div class="icon-float">
     <ul>
@@ -14,13 +118,13 @@
     </div> *@
     <div class="hero-slider2 owl-carousel owl-theme">
         <div class="slider-item" style="background-image: url('/img/images/mmd/banner1.jpeg'); background-size: cover; background-position: center;">
-            @* <div class="container-fluid">
-            <div class="slider-content">
-            <h1>Start Your Beautiful & Bright Future From Here</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus dolor sit amet consec</p>
-            <a href="courses.html" class="default-btn btn">Start a Journey <i class="flaticon-next"></i></a>
-            </div>
-            </div> *@
+             @* <div class="container-fluid">
+             <div class="slider-content">
+             <h1>Start Your Beautiful & Bright Future From Here</h1>
+             <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus dolor sit amet consec</p>
+             <a href="courses.html" class="default-btn btn">Start a Journey <i class="flaticon-next"></i></a>
+             </div>
+             </div> *@
         </div>
         <div class="slider-item" style="background-image: url('/img/images/mmd/banner2.jpg'); background-size: cover; background-position: center;">
         </div>
@@ -125,7 +229,7 @@
 <div class="campus-information-area pb-70 mt-5">
     <div class="container">
         <div class="row align-items-center">
-            <div class="col-lg-6" data-aos="fade-right" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            <div class="col-lg-6" >
                 <div class="campus-content pr-20">
                     <div class="campus-title">
                         <h2>
@@ -140,7 +244,7 @@
                     @* <a href="campus-life.html" class="default-btn btn">Learn More<i class="flaticon-next"></i></a> *@
                 </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            <div class="col-lg-6" >
                 <div class="campus-image pl-20">
                     
                     <img src="~/img/images/mmd/banner6.jpg" alt="Image">
@@ -161,17 +265,18 @@
 
 
 
-<div class="campus-information-area pb-70">
+<div class="campus-information-area bg-grey">
     <div class="container">
         <div class="row align-items-center">
-            
-            <div class="col-lg-6" data-aos="fade-up" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            @* data-aos="fade-up" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true" *@
+            @* data-aos="fade-right" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true" *@
+             <div class="col-lg-6"> 
                 <div class="campus-image pl-20">
 
                     <img src="~/img/images/mmd/banner7.jpg" alt="Image">
                 </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-right" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            <div class="col-lg-6" >
                 <div class="campus-content pr-20">
                     <div class="campus-title">
                         <h2>
@@ -210,11 +315,11 @@
 
 
 
-<div class="campus-information-area pb-70">
+<div class="campus-information-area mt-5 mb-5">
     <div class="container">
         <div class="row align-items-center">
 
-            <div class="col-lg-6" data-aos="fade-right" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            <div class="col-lg-6">
                 <div class="campus-content pr-20">
                     <div class="campus-title">
                         <h2>Latest Rate</h2>
@@ -245,6 +350,7 @@
                         </div>
 
                     </div>
+                    
 
                     @* <a href="campus-life.html" class="default-btn btn">
                         Learn More<i class="flaticon-next"></i>
@@ -252,7 +358,7 @@
                 </div>
             </div>
 
-            <div class="col-lg-6" data-aos="fade-up" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            <div class="col-lg-6">
                 <div class="campus-image pl-20">
                     <img src="~/img/images/mmd/banner7.jpg" alt="Image">
                 </div>
@@ -294,12 +400,79 @@
 
 
 
+<div class="courses-area bg-f4f6f9 ptb-100">
+    <div class="container">
+        <div class="section-title">
+            <h2>
+                Important Links
+            </h2>
+            <p>Stay in the touch with our exciting upcoming events, seminars, and announcements.</p>
+        </div>
+        <div class="link-section">
+                <a href="https://example.com/profile" target="_blank" title="View Profile">
+            <div class="link-card">
+                    <i class="bi bi-link-45deg"></i> Sikkim HRDD
+            </div>
+                </a>
+            
+                <a href="https://example.com/profile" target="_blank" title="View Profile">
+                <div class="link-card">
+                    <i class="bi bi-link-45deg"></i> Government Of Sikkim
+                </div>
+                </a>
+           
+                <a href="https://example.com/profile" target="_blank" title="View Profile">
+            <div class="link-card">
+                    <i class="bi bi-link-45deg"></i> HRDD-ICT
+            </div>
+                </a>
+                <a href="https://example.com/profile" target="_blank" title="View Profile">
+            <div class="link-card">
+                    <i class="bi bi-link-45deg"></i> RUSA
+            </div>
+                </a>
+        </div>
+       
+    </div>
+
+</div>
 
 
-<div class="campus-information-area pb-70">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="campus-information-area pb-70 mt-5" id="aboutus">
     <div class="container">
         <div class="row align-items-center">
-            <div class="col-lg-6" data-aos="fade-right" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            <div class="col-lg-6">
                 <div class="campus-content pr-20">
                     <div class="campus-title">
                         <h2>About Us</h2>
@@ -316,36 +489,11 @@
                     @* <a href="campus-life.html" class="default-btn btn">Learn More<i class="flaticon-next"></i></a> *@
                 </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+            <div class="col-lg-6">
                 <div class="campus-image pl-20">
 
                     <div class="container">
-                        @* <div class="event-card" style="width: 180px;">
-                            <a href="https://example.com/profile" target="_blank" title="View Profile" style="display: inline-flex; align-items: center; text-decoration: none;">
-                                <i class="bi bi-link-45deg" style="font-size: 1.2rem; margin-right: 5px;"></i>
-                                Sikkim HRDD
-                            </a>
-                        </div>
-                        <div class="event-card" style="width: 180px;">
-                            <a href="https://example.com/profile" target="_blank" title="View Profile" style="display: inline-flex; align-items: center; text-decoration: none;">
-                                <i class="bi bi-link-45deg" style="font-size: 1.2rem; margin-right: 5px;"></i>
-                                Government Of Sikkim
-                            </a>
-                        </div>
-                        <div class="event-card" style="width: 180px;">
-                            <a href="https://example.com/profile" target="_blank" title="View Profile" style="display: inline-flex; align-items: center; text-decoration: none;">
-                                <i class="bi bi-link-45deg" style="font-size: 1.2rem; margin-right: 5px;"></i>
-                                HRDD-ICT
-                            </a>
-                        </div>
-                        <div class="event-card" style="width: 180px;">
-                            <a href="https://example.com/profile" target="_blank" title="View Profile" style="display: inline-flex; align-items: center; text-decoration: none;">
-                                <i class="bi bi-link-45deg" style="font-size: 1.2rem; margin-right: 5px;"></i>
-                                RUSA
-                            </a>
-                        </div> *@
-
-
+                        
                         <div class="event-card">
                             <div class="event-image">
                                 <img src="~/img/mmd-profile/profile1.jpeg" alt="Event Image">
@@ -686,16 +834,26 @@
 </section>
  *@
 
-<section class="events-section container mt-4">
+<section class="events-section container mt-4" id="circularandnotice">
     <!-- Title & Search Row -->
     <div class="d-flex justify-content-between align-items-center mb-4">
         <h3 class="m-0">
-            <i class="bi bi-calendar-event"></i> Circular and Notification
+            @* <i class="bi bi-calendar-event"></i> *@
+            Circular and Notification
         </h3>
-        <div class="search-box">
-            <input type="text" class="form-control" placeholder="Search..." style="max-width: 250px;">
+
+        
+      
+
+        <div class="input-group" style="max-width: 250px; height: 40px;">
+            <input type="text" class="form-control" placeholder="Search..." style="height: 40px; padding: 4px 8px; font-size: 0.85rem;">
+            <button class="btn btn-outline-secondary" type="button" style="height: 40px; padding: 4px 8px; font-size: 0.85rem;">
+                <i class="bi bi-search"></i>
+            </button>
         </div>
-       
+
+
+
     </div>
 
     <div class="row">
@@ -780,15 +938,31 @@
 
     <!-- ✅ Pagination -->
 
-    <nav class="d-flex justify-content-center ">
-        <ul class="pagination">
-            <li class="page-item"><a class="page-link" href="#">Previous</a></li>
-            <li class="page-item"><a class="page-link" href="#">1</a></li>
-            <li class="page-item"><a class="page-link" href="#">2</a></li>
-            <li class="page-item"><a class="page-link" href="#">3</a></li>
-            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+
+    <div class="pagination-container">
+        <ul class="page">
+            <!-- Previous Button -->
+            <li class="page__btn disabled">
+                <a href="#"><span class="pagination__number-indicator left"><</span></a>
+            </li>
+
+            <!-- Page Numbers -->
+            <li class="page__numbers"><a href="#">1</a></li>
+            <li class="page__dots">...</li>
+            <li class="page__numbers"><a href="#">3</a></li>
+            <li class="page__numbers active"><a href="#">4</a></li>
+            <li class="page__numbers"><a href="#">5</a></li>
+            <li class="page__dots">...</li>
+            <li class="page__numbers"><a href="#">10</a></li>
+
+            <!-- Next Button -->
+            <li class="page__btn">
+                <a href="#"><span class="pagination__number-indicator right">></span></a>
+            </li>
         </ul>
-    </nav>
+    </div>
+
+
 </section>
 
 
@@ -921,6 +1095,7 @@
             </div>
         </div>
 
+
         <div class="text-center mt-4">
             <a href="./home/VideoAlbum" class="default-btn btn">
                 View More <i class="flaticon-next"></i>
@@ -928,3 +1103,5 @@
         </div>
     </div>
 </div>
+
+

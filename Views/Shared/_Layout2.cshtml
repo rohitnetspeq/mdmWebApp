@@ -61,6 +61,91 @@
                         .icon-float ul li a:hover {
                             background-color: #0056b3;
                         }
+
+
+
+        .top-header-area {
+            padding: 10px 0; /* reduce vertical padding */
+            font-size: 0.85rem; /* slightly smaller text */
+        }
+
+            .top-header-area p {
+                margin: 0;
+            }
+
+            .top-header-area .list ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+                gap: 10px; /* spacing between list items */
+            }
+
+            .top-header-area .font-btn {
+                background: none;
+                border: none;
+                font-size: 0.8rem;
+                cursor: pointer;
+                padding: 2px 6px;
+            }
+
+                .top-header-area .font-btn:hover {
+                    color: #007bff;
+                }
+
+            .top-header-area .theme-switch {
+                position: relative;
+                display: inline-block;
+                width: 32px;
+                height: 16px;
+            }
+
+                .top-header-area .theme-switch input {
+                    opacity: 0;
+                    width: 0;
+                    height: 0;
+                }
+
+            .top-header-area .slider {
+                position: absolute;
+                cursor: pointer;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: #ccc;
+                transition: 0.4s;
+                border-radius: 16px;
+            }
+            
+                        .top-header-area .slider:before {
+                    position: absolute;
+                    content: "";
+                    height: 12px;
+                    width: 12px;
+                    left: 2px;
+                    bottom: 2px;
+                    background-color: #ccc;
+                    transition: 0.4s;
+                    border-radius: 50%;
+                }
+           
+
+                .top-header-area input:checked + .slider:before {
+                    transform: translateX(16px);
+                }
+
+            .top-header-area a {
+                font-size: 0.85rem;
+                text-decoration: none;
+            }
+
+                .top-header-area a:hover {
+                    color: #007bff;
+                }
+
     </style>
     <title>SIST - Sikkim Istitute of science and technology</title>
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
@@ -95,7 +180,7 @@
                                     </label>
                                   </li>
 
-                                  <li><a href="#"><i class="flaticon-user"></i> Login</a></li>
+                                  <li><a href="/home/login"><i class="flaticon-user"></i> Login</a></li>
                             </ul>
 
                         </div>
@@ -111,7 +196,7 @@
             <div class="container">
                 <div class="mobile-responsive-menu">
                     <div class="logo">
-                        <a href="index.html">
+                        <a href="/">
                             <img src="~/css/css2/img/mainlogo-dark1.png" class="main-logo" lt="logo">
                             <img src="~/css/css2/img/mainlogo-light1.png" class="white-logo" alt="logo" />
                         </a>
@@ -122,7 +207,7 @@
         <div class="desktop-nav">
             <div class="container-fluid">
                 <nav class="navbar navbar-expand-md navbar-light">
-                    <a class="navbar-brand" href="#">
+                    <a class="navbar-brand" href="/">
                         @* <img src="~/img/images2/images/sist/logo-dark.png" alt="logo"> *@
                         <img src="~/css/css2/img/mainlogo-dark1.png" class="main-logo" lt="logo">
                         <img src="~/css/css2/img/mainlogo-light1.png" class="white-logo" alt="logo" />
@@ -136,12 +221,12 @@
                                
                             </li>
                             <li class="nav-item">
-                                <a href="#" class="nav-link">
+                                <a href="#aboutus" class="nav-link">
                                     About Us
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="#" class="nav-link">
+                                <a href="#circularandnotice" class="nav-link">
                                     Notice
                                 </a>
                                 
@@ -152,10 +237,10 @@
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li class="nav-item">
-                                        <a href="#" class="nav-link">Photo</a>
+                                        <a href="/home/photogallery" class="nav-link">Photo</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="#" class="nav-link">
+                                        <a href="/home/videogallery" class="nav-link">
                                             Video
                                         </a>
                                        @*  <ul class="dropdown-menu">
